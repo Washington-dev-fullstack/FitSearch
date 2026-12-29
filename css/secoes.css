@@ -32,7 +32,8 @@
 .marca-clara .marca-etiqueta { background: var(--neon); color: var(--tinta); outline-color: rgba(20, 20, 20, 0.45); }
 
 /* ---------- abertura ---------- */
-.abertura { padding: clamp(28px, 5vw, 64px) 0 clamp(48px, 7vw, 88px); }
+/* As tiras da cortina balançam para fora da tela: sem o corte, a página alarga no celular */
+.abertura { padding: clamp(28px, 5vw, 64px) 0 clamp(48px, 7vw, 88px); overflow-x: clip; }
 .abertura-grade { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
 .abertura-texto { container-type: inline-size; min-width: 0; }
 .abertura-titulo { margin-top: 1.2rem; font-size: min(var(--t-titulo), 10cqi); line-height: 0.95; letter-spacing: -0.045em; }
